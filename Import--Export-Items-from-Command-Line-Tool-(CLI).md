@@ -21,11 +21,17 @@ To install the Tool Developers run (from the class path).
 
 `java -jar {importertoolfilename} {command} -a {path/archivefilename.zip} -s {serverurl} -u {username} -p {password} -P {portalname1,portalname2}`
 
+Mandatory and Optional Parameters
+* P is an optional parameter. List the portal names or item names separated by comma (,)
+* a, s, u, p are mandatory parameters. 
+  
+   > 1. a indicates the path to the archive imported.
 
-| Mandatory Parameters| Optional Parameters |
-| --------------------| ------------------- |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
+   > 2. s indicates the URL of the server performing the import or export
+
+   > 3. u and p indicate the credentials
+
+The command works when the mandatory parameters are present. The order of the parameters is irrelevant.
 
 Refer to the Backbase CXP 5,6.0-SNAPSHOT topic for package instructions.
 
