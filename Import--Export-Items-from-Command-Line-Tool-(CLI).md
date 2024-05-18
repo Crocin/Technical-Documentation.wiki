@@ -2,7 +2,7 @@
 Developers with Admin privileges import/export items using the Backbase CLI Tools.
 
 ## Table of contents
-- [Log In as Administrator](# Log In as Administrator)
+- [Log In as Administrator](#)
 - [Installation of the CLI Tool](#)
 - [Import Items From a Widget](#)
 - [Commands to Import/Export Items](#)
