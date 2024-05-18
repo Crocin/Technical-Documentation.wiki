@@ -4,8 +4,8 @@ Developers with Admin privileges import/export items using the Backbase CLI Tool
 ## Table of contents
 - [How to Log In As Administrator](#)
 - [Installation of the CLI Tool](#)
-- [Import Items](#)
-- [Export Items](#)
+- [Import Items From a Widget](#)
+- [Commands to Import/Export Items](#)
 
 # How to Log In As Administrator
 ## To login as an Administrator refer the below sections:
@@ -17,11 +17,21 @@ Developers with Admin privileges import/export items using the Backbase CLI Tool
 * References for Backbase CXP in tabular form.
 
 # Installation of the CLI Tool
-To install the Tool Developers run (from the class path).
+To install the Tool developers, need the jar file.
+
+`importer-5.6.0-SNAPSHOT-jar-with-dependencies.jar file`
+
+Refer to the Backbase CXP 5,6.0-SNAPSHOT topic for package instructions.
+
+
+
+# Import Items From A Widget
+
+To import a single item, developers run the command from the class path:
 
 `java -jar {importertoolfilename} {command} -a {path/archivefilename.zip} -s {serverurl} -u {username} -p {password} -P {portalname1,portalname2}`
 
-Mandatory and Optional Parameters
+**Mandatory and Optional Parameters**
 * P is an optional parameter. List the portal names or item names separated by comma (,)
 * a, s, u, p are mandatory parameters. 
   
@@ -33,9 +43,25 @@ Mandatory and Optional Parameters
 
 The command works when the mandatory parameters are present. The order of the parameters is irrelevant.
 
-Refer to the Backbase CXP 5,6.0-SNAPSHOT topic for package instructions.
 
-# Import Items
+# Commands To Import/Export Items 
+
+* Export Portal
+Exports the Portal with Content
+
+* Export Portal Model
+Exports the model XML of the portal.
+
+* Export Page
+Exports a Master page.
+
+* Export Widget
+Exports a widget
+
+* Export Layout
+Exports a layout or container
+
+
 
 
 
