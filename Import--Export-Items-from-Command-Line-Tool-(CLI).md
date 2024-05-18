@@ -16,6 +16,9 @@ Developers with Admin privileges import/export items using the Backbase CLI Tool
 * CXP Manager Guide User Guide.pdf — a manual for CXP Manager targeted to an audience of business users.
 * References.pdf — a reference for Backbase CXP in tabular form.
 
+# Installation of the CLI Tool
+To install the Backbase CLI Tool refer to the Backbase CXP 5,6.0-SNAPSHOT document.
+
 
 
 
