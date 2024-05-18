@@ -17,11 +17,19 @@ Developers with Admin privileges import/export items using the Backbase CLI Tool
 * References for Backbase CXP in tabular form.
 
 # Installation of the CLI Tool
-Developers use the jar file to install the CLI Tool.
+To install the Tool Developers run (from the class path).
 
-`importer-5.6.0-SNAPSHOT-jar-with-dependencies.jar`
+`java -jar {importertoolfilename} {command} -a {path/archivefilename.zip} -s {serverurl} -u {username} -p {password} -P {portalname1,portalname2}`
+
+
+| Mandatory Parameters| Optional Parameters |
+| --------------------| ------------------- |
+| Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  |
 
 Refer to the Backbase CXP 5,6.0-SNAPSHOT topic for package instructions.
+
+# Import Items
 
 
 
