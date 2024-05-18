@@ -32,14 +32,14 @@ To import a single item, developers run the command from the class path:
 `java -jar {importertoolfilename} {command} -a {path/archivefilename.zip} -s {serverurl} -u {username} -p {password} -P {portalname1,portalname2}`
 
 **Mandatory and Optional Parameters**
-* P is an optional parameter. List the portal names or item names separated by comma (,)
-* a, s, u, p are mandatory parameters. 
-  
-   > 1. a indicates the path to the archive imported.
 
-   > 2. s indicates the URL of the server performing the import or export
+`P            Optional parameter. List the portal names or item names separated by comma (,)`
 
-   > 3. u and p indicate the credentials
+ `a            Mandatory parameter. a indicates the path to the archive imported.`
+ 
+ `s            Mandatory parameter. s indicates the URL of the server performing the import or export.`
+ 
+ `u and p      Mandatory parameters. u and p indicate the credentials `
 
 The command works when the mandatory parameters are present. The order of the parameters is irrelevant.
 
@@ -60,6 +60,16 @@ Exports a widget
 
 * Export Layout
 Exports a layout or container
+
+* Import Portal Model
+Imports a portal XML model
+
+* Import Archive
+Imports an archive. The archive contains any of the elements as portal, page, and so on that developers want to export.
+
+
+
+
 
 
 
