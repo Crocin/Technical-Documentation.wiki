@@ -6,6 +6,7 @@ Developers with Admin privileges import/export items using the Backbase CLI Tool
 - [Installation of the CLI Tool](#)
 - [Import Items From a Widget](#)
 - [Commands to Import/Export Items](#)
+- [Glossary](#)
 
 # How to Log In As Administrator
 ## To login as an Administrator refer the below sections:
@@ -66,6 +67,11 @@ Imports a portal XML model
 
 * Import Archive
 Imports an archive. The archive contains any of the elements as portal, page, and so on that developers want to export.
+
+
+
+# Glossary
+Refer the Glossary of the Backbase CXP 5.6.0SNAPSHOT document.
 
 
 
